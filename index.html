@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pavithra Natarajan - Portfolio</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to right, pink, purple);
+      color: #333;
+    }
+    header {
+      text-align: center;
+      padding: 2rem;
+      background: rgba(255, 255, 255, 0.6);
+      border-bottom: 3px solid purple;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+      color: #4B0082;
+    }
+    header p {
+      font-size: 1.2rem;
+      margin-top: 0.5rem;
+      color: #333;
+    }
+    nav {
+      text-align: center;
+      background: #800080;
+      padding: 1rem;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    section {
+      padding: 3rem;
+      text-align: center;
+    }
+    .card {
+      background: white;
+      margin: 1rem auto;
+      padding: 1.5rem;
+      max-width: 600px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    }
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background: #4B0082;
+      color: white;
+      margin-top: 2rem;
+    }
+    form input, form textarea {
+      width: 90%;
+      padding: 10px;
+      margin: 10px 0;
+      border: 1px solid #aaa;
+      border-radius: 5px;
+    }
+    button {
+      padding: 10px 20px;
+      background: #800080;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #4B0082;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Pavithra Natarajan</h1>
+    <p>BCA Department | Arcot Sri Mahalakshmi Women's College, Villapakkam</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#experience">Experience</a>
+    <a href="#projects">Projects</a>
+    <a href="#hobbies">Hobbies</a>
+    <a href="#activities">Co-Curricular</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about">
+    <div class="card">
+      <h2>About Me</h2>
+      <p>Hello! I am <b>Pavithra Natarajan</b>, a BCA student at <b>Arcot Sri Mahalakshmi Women's College, Villapakkam</b>.  
+      I am passionate about web development, programming, and learning new technologies to build useful applications.</p>
+    </div>
+  </section>
+
+  <section id="education">
+    <div class="card">
+      <h2>Education</h2>
+      <ul style="list-style:none; padding:0;">
+        <li>🎓 Bachelor of Computer Applications (BCA)</li>
+        <li>Arcot Sri Mahalakshmi Women's College, Villapakkam</li>
+        <li>📖 Higher Secondary Schooling</li>
+        <li>Sri Ramakrishna BHEL Hr Sec School, Ranipet</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="card">
+      <h2>My Skills</h2>
+      <ul style="list-style:none; padding:0;">
+        <li>💻 HTML, CSS & JavaScript</li>
+        <li>🖥️ C, C++ & Java (Basics)</li>
+        <li>📊 SQL & Database Management</li>
+        <li>🌐 Web Design & Development</li>
+        <li>📝 Creative Writing & Communication</li>
+        <li>🤝 Teamwork & Leadership</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="card">
+      <h2>Experience</h2>
+      <ul style="list-style:none; padding:0;">
+        <li>💼 Internship in Web Development (Mini Projects & Practice)</li>
+        <li>👩‍💻 Created personal portfolio website using HTML, CSS, JS</li>
+        <li>📱 Developed small projects like calculator and student system</li>
+        <li>🎯 Actively learning new technologies through workshops</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="card">
+      <h2>Projects</h2>
+      <p>Some sample projects I have worked on:</p>
+      <ul style="list-style:none; padding:0;">
+        <li>✔ Personal Portfolio Website</li>
+        <li>✔ Student Management System</li>
+        <li>✔ Simple Calculator (HTML, CSS, JS)</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="hobbies">
+    <div class="card">
+      <h2>My Hobbies</h2>
+      <p>In my free time, I enjoy:</p>
+      <ul style="list-style:none; padding:0;">
+        <li>🎨 Drawing</li>
+        <li>🌱 Planting</li>
+        <li>🎤 Singing</li>
+        <li>✈️ Travelling</li>
+        <li>🗣️ Learning Languages</li>
+        <li>✍️ Fiction Writing</li>
+        <li>🧘 Yoga & Meditation</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="activities">
+    <div class="card">
+      <h2>Co-Curricular Activities</h2>
+      <ul style="list-style:none; padding:0;">
+        <li>🏆 Participated in coding competitions</li>
+        <li>📚 Attended workshops on web development</li>
+        <li>🤝 Active member of cultural events in college</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="card">
+      <h2>Contact Me</h2>
+      <p>If you’d like to get in touch, please fill the form below:</p>
+      <form onsubmit="sendMessage(event)">
+        <input type="text" id="name" placeholder="Your Name" required>
+        <input type="email" id="email" placeholder="Your Email" required>
+        <textarea id="message" rows="4" placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Pavithra Natarajan. All Rights Reserved.</p>
+  </footer>
+
+  <script>
+    function sendMessage(event) {
+      event.preventDefault();
+      let name = document.getElementById("name").value;
+      alert("Thank you " + name + "! Your message has been received.");
+      document.getElementById("name").value = "";
+      document.getElementById("email").value = "";
+      document.getElementById("message").value = "";
+    }
+  </script>
+
+</body>
+</html>
